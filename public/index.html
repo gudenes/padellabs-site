@@ -50,7 +50,7 @@ a{color:#0E1A2B}a:hover{color:#0369A1}
 .imark{animation:lockpop .5s ease 1.75s both}@keyframes lockpop{50%{transform:scale(1.08)}}
 .idot{transform-box:view-box;animation:dotIn 2s cubic-bezier(.5,0,.2,1) both;fill:#0E1A2B}
 @keyframes dotIn{0%{opacity:0;fill:#9BCB1B;transform:translate(var(--fx),var(--fy)) scale(.3)}25%{opacity:1;fill:#9BCB1B;transform:translate(var(--fx),var(--fy)) scale(.6)}55%{fill:#9BCB1B;transform:translate(calc(var(--fx)*.8),calc(var(--fy)*.8)) scale(.7)}85%,100%{opacity:1;fill:#0E1A2B;transform:translate(0,0) scale(1)}}
-.ibond{stroke-dasharray:1;stroke-dashoffset:1;animation:bond .6s ease 1.7s forwards}@keyframes bond{to{stroke-dashoffset:0}}
+.ibond{stroke-dasharray:1;stroke-dashoffset:1;animation:bond .9s ease 1.6s forwards}@keyframes bond{to{stroke-dashoffset:0}}
 .ilbl{position:absolute;white-space:nowrap;font-size:11px;font-weight:700;letter-spacing:.1em;color:#0E1A2B;opacity:0;animation:lbl 2.1s ease .3s both}.ilbl b{color:#7FA816}
 @keyframes lbl{20%,65%{opacity:1}100%{opacity:0}}
 .iword{max-width:0;opacity:0;animation:word .8s cubic-bezier(.2,.7,.2,1) 2.3s forwards}@keyframes word{to{max-width:560px;opacity:1}}
@@ -230,14 +230,14 @@ a{color:#0E1A2B}a:hover{color:#0369A1}
 <div style="display: flex; align-items: center">
 <div style="position: relative; width: 170px; height: 170px; flex: 0 0 170px">
 <svg class="imark" viewBox="0 0 48 48" width="170" height="170" style="overflow: visible">
-<path class="ibond" pathLength="1" d="M24 6 39.6 15V33L24 42 8.4 33V15Z M24 24V6 M24 24 8.4 33 M24 24 39.6 15 M8.4 15 18 31" fill="none" stroke="#0E1A2B" stroke-width="3" stroke-linecap="round"></path>
-<circle class="idot" cx="24" cy="6" r="4.6" style="--fx: -14px; --fy: -16px"></circle>
-<circle class="idot" cx="39.6" cy="15" r="4.6" style="--fx: 22px; --fy: -10px; animation-delay: .08s"></circle>
-<circle class="idot" cx="39.6" cy="33" r="4.6" style="--fx: 18px; --fy: 16px; animation-delay: .16s"></circle>
-<circle class="idot" cx="24" cy="42" r="4.6" style="--fx: -4px; --fy: 22px; animation-delay: .24s"></circle>
-<circle class="idot" cx="8.4" cy="33" r="4.6" style="--fx: -22px; --fy: 10px; animation-delay: .12s"></circle>
-<circle class="idot" cx="8.4" cy="15" r="4.6" style="--fx: -20px; --fy: -6px; animation-delay: .2s"></circle>
-<circle class="idot" cx="24" cy="24" r="5.6" style="--fx: 2px; --fy: 0px; animation-delay: .04s"></circle>
+<path class="ibond" pathLength="1" d="M8.4 33V15L24 6 39.6 15 M8.4 33 24 42 39.6 33 M24 6V42 M24 24 8.4 33 M24 24 39.6 33 M24 24 39.6 15 M24 6 8.4 33 M24 6 30.24 16.8 M33.36 22.2 39.6 33 M8.4 15 14.64 25.8 M17.76 31.2 24 42" fill="none" stroke="#0E1A2B" stroke-width="1.9" stroke-linecap="round"></path>
+<circle class="idot" cx="24" cy="6" r="3.7" style="--fx: -14px; --fy: -16px"></circle>
+<circle class="idot" cx="39.6" cy="15" r="3.7" style="--fx: 22px; --fy: -10px; animation-delay: .08s"></circle>
+<circle class="idot" cx="39.6" cy="33" r="3.7" style="--fx: 18px; --fy: 16px; animation-delay: .16s"></circle>
+<circle class="idot" cx="24" cy="42" r="3.7" style="--fx: -4px; --fy: 22px; animation-delay: .24s"></circle>
+<circle class="idot" cx="8.4" cy="33" r="3.7" style="--fx: -22px; --fy: 10px; animation-delay: .12s"></circle>
+<circle class="idot" cx="8.4" cy="15" r="3.7" style="--fx: -20px; --fy: -6px; animation-delay: .2s"></circle>
+<circle class="idot" cx="24" cy="24" r="4.5" style="--fx: 2px; --fy: 0px; animation-delay: .04s"></circle>
 </svg>
 <span class="ilbl mono" style="right: 150px; top: 18px">HEAD <b>0.91</b></span>
 <span class="ilbl mono" style="left: 156px; top: 18px">RACKET ARM <b>0.98</b></span>
